@@ -1,8 +1,9 @@
-# PRODIGY_CS_03 - Password Complexity Checker
+# PRODIGY_CS_03 - Password Security Suite
 
-## 🎨 Two Versions Available!
-- **Standard Version**: `password_checker.py` - Clean, functional password analyzer
-- **Enhanced UI/UX Version**: `password_checker_enhanced.py` - Professional colorful interface with progress bars and visual indicators
+## 🎨 Three Tools Available!
+- **Password Checker**: `password_checker.py` - Analyzes password strength with detailed feedback
+- **Password Manager**: `password_manager.py` - 🆕 Smart generator & automatic improvement suggestions
+- **Enhanced UI/UX Version**: `password_checker_enhanced.py` - Professional colorful interface (optional)
 
 ## 📋 Task Description
 **Prodigy InfoTech Cybersecurity Internship - Task 03**
@@ -41,12 +42,38 @@ The tool evaluates passwords based on the following criteria:
 
 ## 🚀 How to Use
 
-### Standard Version
+### 1. Password Checker (Standard Version)
 ```bash
 python password_checker.py
 ```
+Analyzes password strength with detailed scoring and recommendations.
 
-### Enhanced UI/UX Version (Recommended for Internship Demos!)
+### 2. Smart Password Manager 🆕 (RECOMMENDED!)
+```bash
+python password_manager.py
+```
+
+**Key Features:**
+- 🎲 **Auto-Generate Strong Passwords** - Create secure random passwords
+- 💡 **Smart Improvement Suggestions** - Automatically suggests better versions of weak passwords
+- 🔍 **Quick Strength Check** - Instant password analysis
+- 📋 **Bulk Generation** - Generate multiple password options at once
+
+**What Makes It Smart:**
+- Detects weak passwords and provides 5 improved versions automatically
+- Uses cryptographically secure random generation
+- Offers both random and memorable password styles
+- Customizable length and character requirements
+- Real-time strength visualization
+
+**Menu Options:**
+1. **Generate Strong Password** - Create new secure passwords with custom options
+2. **Improve Weak Password** - Enter your weak password, get 5 smart improvements
+3. **Check Password Strength** - Quick analysis with auto-suggestions
+4. **Generate Multiple Passwords** - Get 5-20 password options instantly
+5. **Exit**
+
+### 3. Enhanced UI/UX Version (Optional - For Demos)
 ```bash
 python password_checker_enhanced.py
 ```
